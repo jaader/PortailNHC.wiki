@@ -44,3 +44,15 @@ arrêter
 SOCKET-OUT: {"cmd":"executeactions", "id":0,"value1":0}
 
 SOCKET-IN: {"cmd":"executeactions","data":{"error":0}}
+
+
+
+Autres commandes a documenter :
+
+listthermostat, 
+listthermostatHVAC, 
+startevents, 
+readtariffdata, 
+getalarms, 
+
+
