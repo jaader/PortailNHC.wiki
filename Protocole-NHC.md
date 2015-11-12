@@ -1,18 +1,17 @@
 Les communications entre l'app et l'interface sont codée en JSON.
 
-
-1. Récupération des infos sur le système :
+**1. Récupération des infos sur le système :**
 
 SOCKET-OUT : {"cmd":"systeminfo"}
 SOCKET-IN : {"cmd":"systeminfo","data":{"swversion":"1.10.0.34209","api":"1.19","time":"20150928193828","language":"EN","currency":"EUR","units":0,"DST":0,"TZ":0,"lastenergyerase":"","lastconfig":""}} 
 
-2. Récupération des zones :
+**2. Récupération des zones :**
 
 SOCKET-OUT: {"cmd":"listlocations"}
 
 SOCKET-IN: {"cmd":"listlocations","data":[{"id":0,"name":""},{"id":1,"name":"Séjour"},{"id":2,"name":"Cuisine"},{"id":3,"name":"Hall"},{"id":5,"name":"SDB"},{"id":6,"name":"Chambre Parents"},{"id":7,"name":"Bureau"},{"id":8,"name":"Chambre Mlle"},{"id":10,"name":"Général"}]}
 
-3. Récupération des actions :
+**3. Récupération des actions :**
 
 SOCKET-OUT: {"cmd":"listactions"}
 SOCKET-IN: {"cmd":"listactions","data":[{"id":0,"name":"Appliques salon","type":1,"location":1,"value1":0},
