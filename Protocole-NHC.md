@@ -1,18 +1,18 @@
 Les communications entre l'app et l'interface sont codée en JSON.
 
-**1. Récupération des infos sur le système :**
+###1. Récupération des infos sur le système
 
 SOCKET-OUT : {"cmd":"systeminfo"}
 
 SOCKET-IN : {"cmd":"systeminfo","data":{"swversion":"1.10.0.34209","api":"1.19","time":"20150928193828","language":"EN","currency":"EUR","units":0,"DST":0,"TZ":0,"lastenergyerase":"","lastconfig":""}} 
 
-**2. Récupération des zones :**
+###2. Récupération des zones
 
 SOCKET-OUT: {"cmd":"listlocations"}
 
 SOCKET-IN: {"cmd":"listlocations","data":[{"id":0,"name":""},{"id":1,"name":"Séjour"},{"id":2,"name":"Cuisine"},{"id":3,"name":"Hall"},{"id":5,"name":"SDB"},{"id":6,"name":"Chambre Parents"},{"id":7,"name":"Bureau"},{"id":8,"name":"Chambre Mlle"},{"id":10,"name":"Général"}]}
 
-**3. Récupération des actions :**
+###3. Récupération des actions
 
 SOCKET-OUT: {"cmd":"listactions"}
 
@@ -22,24 +22,22 @@ SOCKET-IN: {"cmd":"listactions","data":[{"id":0,"name":"Appliques salon","type":
 {"id":33,"name":"Ambiance Fête","type":1,"location":1,"value1":0},{"id":52,"name":"Volets Chambre Parents","type":4,"location":6,"value1":0,"value2":27,"value3":27}]}
 
 
-Type d'actions :
+####Type d'actions
 
 1 on/off
-
 0 démarrage mais pas de d'arrêt
-
 4 volet/moteur
 
 
-**4. Exécution d'une action simple (on/off) (type 1):**
+###4. Exécution d'une action simple (on/off) (type 1)
 
-démarrer
+####démarrer
 
 SOCKET-OUT: {"cmd":"executeactions", "id":0,"value1":100}
 
 SOCKET-IN: {"cmd":"executeactions","data":{"error":0}}
 
-arrêter
+####arrêter
 
 SOCKET-OUT: {"cmd":"executeactions", "id":0,"value1":0}
 
@@ -47,7 +45,7 @@ SOCKET-IN: {"cmd":"executeactions","data":{"error":0}}
 
 
 
-Autres commandes a documenter :
+###Autres commandes a documenter
 
 listthermostat, 
 listthermostatHVAC, 
